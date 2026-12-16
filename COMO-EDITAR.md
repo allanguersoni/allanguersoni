@@ -11,3 +11,12 @@ Tudo sai de `config.json`. Não edite o `README.md` nem a pasta `dist/` na mão:
 Rodar localmente: `npm ci && npm run build` (sem token usa `data/snapshot.json`; com `GITHUB_TOKEN` busca seus números reais).
 
 No GitHub, o workflow `.github/workflows/update.yml` roda todo dia e sempre que você muda `config.json`.
+
+## Quer um igual no seu perfil?
+
+1. Neste repositório, toque em **Use this template → Create a new repository**. O nome tem que ser exatamente o seu usuário do GitHub (ex.: `joaosilva/joaosilva`), e o repositório precisa ser **público**.
+2. No seu repositório novo, edite o `config.json`: `username`, `name`, `tagline`, `location`, `photo.url` (`https://github.com/SEU-USUARIO.png?size=460`), `about`, `stack`, `projects` e `links`. Apague a linha `crop` para usar a foto inteira, ou ajuste o recorte.
+3. Salve (commit). O workflow roda sozinho e gera os cards com a sua foto e os seus números. Se não rodar, vá em **Actions → Atualizar README → Run workflow**.
+4. Se o workflow falhar ao dar push: **Settings → Actions → General → Workflow permissions → Read and write**.
+
+Até a primeira rodada, o repositório mostra os cards do Allan. Depois disso, tudo é seu e atualiza todo dia.
