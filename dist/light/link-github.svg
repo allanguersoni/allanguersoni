@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="44" viewBox="0 0 172 44" role="img" aria-label="GitHub">
+<title>GitHub</title>
+<style>
+
+@keyframes pop{0%{opacity:0;transform:scale(.2)}4%{opacity:1;transform:scale(1)}62%{opacity:1;transform:scale(1)}66%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}4%{opacity:1}62%{opacity:1}66%,100%{opacity:0}}
+@keyframes slide{0%{opacity:0;transform:translateX(-14px)}4%{opacity:1;transform:translateX(0)}62%{opacity:1;transform:translateX(0)}66%,100%{opacity:0;transform:translateX(0)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}5%{opacity:1;transform:scaleX(1)}62%{opacity:1;transform:scaleX(1)}66%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-220px)}3%{opacity:1}6%{transform:translateY(0)}7%{transform:translateY(-7px)}8.5%{transform:translateY(0)}62%{opacity:1;transform:translateY(0)}66%,100%{opacity:0;transform:translateY(0)}}
+@keyframes noiseout{0%,18%{opacity:1}22%,88%{opacity:0}92%,100%{opacity:1}}
+@keyframes letterin{0%,22%{opacity:0}26%,84%{opacity:1}88%,100%{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+
+.a{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop}.fade{animation-name:fade}.slide{animation-name:slide}.flip{animation-name:flip}.drop{animation-name:drop;transform-origin:bottom}
+.noise{animation-name:noiseout}.letter{animation-name:letterin}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="171" height="43" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="128" y="19.5" width="5" height="5" rx="1.5" fill="#ebedf0" class="a pop" style="animation-delay:0.2s"/><rect x="135" y="19.5" width="5" height="5" rx="1.5" fill="#9be9a8" class="a pop" style="animation-delay:0.32s"/><rect x="142" y="19.5" width="5" height="5" rx="1.5" fill="#40c463" class="a pop" style="animation-delay:0.44s"/><rect x="149" y="19.5" width="5" height="5" rx="1.5" fill="#30a14e" class="a pop" style="animation-delay:0.56s"/><rect x="156" y="19.5" width="5" height="5" rx="1.5" fill="#216e39" class="a pop" style="animation-delay:0.68s"/><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#1f2328" transform="translate(16 13) scale(0.75)"/>
+<text x="44" y="27" class="sans" font-size="13.5" font-weight="600" fill="#1f2328">GitHub</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "allanguersoni",
+  "version": "1.0.0",
+  "description": "README de perfil feito de quadradinhos",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0"
+  },
+  "private": true
+}

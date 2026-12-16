@@ -1,0 +1,51 @@
+{
+  "username": "allanguersoni",
+  "name": ["ALLAN", "GUERSONI"],
+  "tagline": "Performance & Observabilidade · Python · IA aplicada",
+  "location": "São Paulo, Brasil",
+  "photo": {
+    "file": "assets/photo.png",
+    "url": "https://github.com/allanguersoni.png?size=460",
+    "crop": { "x": 0.2, "y": 0.02, "size": 0.7 },
+    "background": 0.08
+  },
+  "about": [
+    { "ref": "HEAD -> main", "type": "feat", "msg": "performance de software, testes de carga e caça a gargalos" },
+    { "type": "feat", "msg": "observabilidade: métricas, logs e traces (Dynatrace, K8s)" },
+    { "type": "feat", "msg": "automação com Python e IA aplicada a problemas reais" },
+    { "type": "wip", "msg": "Secretária AI — atendimento e vendas por WhatsApp com IA" },
+    { "type": "wip", "msg": "ADesign — web design e experiência (allandesign.com.br)" },
+    { "type": "learn", "msg": "RAG, MCP e orquestração de agentes" },
+    { "ref": "tag: v1.0", "type": "init", "msg": "São Paulo, Brasil · curiosidade, método e construção contínua" }
+  ],
+  "stack": [
+    { "name": "JMeter", "icon": "text:JM:D22128" },
+    { "name": "Dynatrace", "icon": "siDynatrace" },
+    { "name": "Grafana", "icon": "siGrafana" },
+    { "name": "Kubernetes", "icon": "siKubernetes" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Bash", "icon": "siGnubash" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Spring Boot", "icon": "siSpringboot" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "Claude", "icon": "siClaude" }
+  ],
+  "languages": { "exclude": [], "top": 6 },
+  "projects": [
+    { "title": "jarvis-alexa-open", "url": "https://github.com/allanguersoni/jarvis-alexa-open", "repo": "jarvis-alexa-open" },
+    { "title": "invest-ranker-api", "url": "https://github.com/allanguersoni/invest-ranker-api", "repo": "invest-ranker-api" },
+    { "title": "Secretária AI", "url": "https://github.com/allanguersoni", "desc": "Atendimento e vendas por WhatsApp com IA para pequenos negócios.", "lang": "Em desenvolvimento" },
+    { "title": "ADesign", "url": "https://allandesign.com.br", "desc": "Web design, hospedagem e serviços digitais com foco em experiência.", "lang": "Next.js" }
+  ],
+  "links": [
+    { "label": "Instagram", "icon": "siInstagram", "url": "https://instagram.com/aguersoni_" },
+    { "label": "GitHub", "icon": "siGithub", "url": "https://github.com/allanguersoni" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "label": "E-mail", "icon": "mail", "url": "" },
+    { "label": "Site", "icon": "globe", "url": "https://allandesign.com.br" }
+  ]
+}
