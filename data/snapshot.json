@@ -1,6 +1,6 @@
 {
  "fetchedAt": "2026-12-16",
- "source": "snapshot",
+ "source": "github",
  "calendar": [
   {
    "date": "2025-12-14",
@@ -1472,28 +1472,68 @@
   },
   {
    "date": "2026-12-16",
-   "count": 0
+   "count": 1
   }
  ],
- "totalContributions": 33,
+ "totalContributions": 34,
  "pullRequests": 12,
  "issues": 0,
  "stars": 1,
  "repos": 12,
  "languages": {
-  "JavaScript": 207019,
-  "HTML": 126895,
+  "JavaScript": 238211,
+  "Shell": 10016,
   "Java": 31948,
   "Python": 30205,
+  "HTML": 126895,
   "CSS": 10126,
-  "Shell": 10016,
   "Less": 6691
  },
  "repos_meta": {
+  "allanguersoni": {
+   "desc": "",
+   "lang": "JavaScript",
+   "stars": 0
+  },
   "jarvis-alexa-open": {
    "desc": "Jarvis: assistente de IA com a sua escolha de modelo, falando pela Alexa (pt-BR)",
    "lang": "JavaScript",
    "stars": 1
+  },
+  "dsh-unrestricted": {
+   "desc": "DeepSeek Harness Web 可开关破限提示词插件，支持多模式、子代理和锚点兼容检查。",
+   "lang": "JavaScript",
+   "stars": 1
+  },
+  "deepseek-harness": {
+   "desc": "DeepSeek Harness: Everything is a Plugin.",
+   "lang": "TypeScript",
+   "stars": 0
+  },
+  "OpenWA": {
+   "desc": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
+   "lang": "TypeScript",
+   "stars": 0
+  },
+  "hermes-agent": {
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 0
+  },
+  "9router": {
+   "desc": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+   "lang": "JavaScript",
+   "stars": 0
+  },
+  "firecrawl": {
+   "desc": "🔥 Search, scrape, and clean the web for AI agents.",
+   "lang": "TypeScript",
+   "stars": 0
+  },
+  "bia": {
+   "desc": "AWS + IA",
+   "lang": "JavaScript",
+   "stars": 0
   },
   "invest-ranker-api": {
    "desc": "\"Motor Quantitativo\" real para medir se vale a pena investir num FII",
@@ -1503,6 +1543,11 @@
   "gitflow-tutorial": {
    "desc": "Lab SRE teste do gitflow-tutorial",
    "lang": "HTML",
+   "stars": 0
+  },
+  "wm-ai": {
+   "desc": "Worm-AI — blackAI",
+   "lang": "Python",
    "stars": 0
   }
  }
