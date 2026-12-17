@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16",
+ "fetchedAt": "2026-12-17",
  "source": "github",
  "calendar": [
   {
@@ -1472,14 +1472,18 @@
   },
   {
    "date": "2026-12-16",
-   "count": 1
+   "count": 3
+  },
+  {
+   "date": "2026-12-17",
+   "count": 0
   }
  ],
- "totalContributions": 34,
+ "totalContributions": 36,
  "pullRequests": 12,
  "issues": 0,
  "stars": 1,
- "repos": 12,
+ "repos": 13,
  "languages": {
   "JavaScript": 238211,
   "Shell": 10016,
@@ -1528,6 +1532,11 @@
   "firecrawl": {
    "desc": "🔥 Search, scrape, and clean the web for AI agents.",
    "lang": "TypeScript",
+   "stars": 0
+  },
+  "spiderfoot": {
+   "desc": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.",
+   "lang": "Python",
    "stars": 0
   },
   "bia": {
